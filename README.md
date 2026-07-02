@@ -6,12 +6,6 @@
 
 <img src="https://readme-typing-svg.herokuapp.com?font=Fira+Code&weight=600&size=22&pause=1000&color=00C4FF&center=true&vCenter=true&width=750&lines=Data+Analytics+%7C+Machine+Learning+%7C+Business+Intelligence;Python+%7C+Power+BI+%7C+SQL+%7C+Excel;Industrial+%26+Production+Engineering+Student;Open+Source+Learner+%7C+Problem+Solver;Always+Learning+Something+New+🚀" />
 
-<p>
-<img src="https://komarev.com/ghpvc/?username=YOUR_USERNAME&label=Profile%20Views&color=0e75b6&style=for-the-badge"/>
-<img src="https://img.shields.io/github/followers/YOUR_USERNAME?label=Followers&style=for-the-badge"/>
-<img src="https://img.shields.io/github/stars/YOUR_USERNAME?affiliations=OWNER&style=for-the-badge"/>
-</p>
-
 </div>
 
 ---
